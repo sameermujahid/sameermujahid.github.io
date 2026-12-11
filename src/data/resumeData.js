@@ -576,9 +576,9 @@ const resumeData = {
     infoBody: 'I’m always open to new opportunities, collaborations, and conversations. Feel free to reach out for projects, job opportunities, or just to say hello!',
     form: {
       nameLabel: 'Your Name',
-      namePlaceholder: 'John Doe',
+      namePlaceholder: 'Your Name',
       emailLabel: 'Email Address',
-      emailPlaceholder: 'john@example.com',
+      emailPlaceholder: 'your@email.com',
       messageLabel: 'Message',
       messagePlaceholder: 'Tell me about your project, opportunity, or idea...',
       submitLabel: 'Send Message',
